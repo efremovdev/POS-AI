@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+
+# Generated database (460 MB) — rebuild with: python3 seed.py && python3 bulk_add.py
+pos.db
+pos.db-wal
+pos.db-shm
